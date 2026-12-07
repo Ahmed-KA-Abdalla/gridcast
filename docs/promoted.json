@@ -1,11 +1,11 @@
 {
  "coefficients": {
   "(6, 12]": {
-   "down": 0.881361088994012,
-   "up": -0.09112429739745061
+   "down": 0.8895391699289111,
+   "up": -0.11764820858547613
   }
  },
- "generated": "2026-11-30T20:25:19.102129+00:00",
+ "generated": "2026-12-07T20:54:58.488655+00:00",
  "history": [
   {
    "fitted": {
@@ -305,109 +305,138 @@
    "promoted": [
     "(6, 12]"
    ]
+  },
+  {
+   "fitted": {
+    "(0, 3]": {
+     "down": 0.5282084864090925,
+     "up": 0.03433274673705822
+    },
+    "(12, 24]": {
+     "down": 1.982029589259983,
+     "up": -0.8037624577123526
+    },
+    "(24, 48]": {
+     "down": 1.7706857530049258,
+     "up": -0.8428234525940839
+    },
+    "(3, 6]": {
+     "down": 0.6938422410942279,
+     "up": 0.01247795059353765
+    },
+    "(6, 12]": {
+     "down": 0.8895391699289111,
+     "up": -0.11764820858547613
+    }
+   },
+   "generated": "2026-12-07T20:54:58.488655+00:00",
+   "model": "asymmetric",
+   "promoted": [
+    "(6, 12]"
+   ]
   }
  ],
  "model": "asymmetric",
  "verdicts": [
   {
    "band": "(0, 3]",
-   "damping_down": 0.528331715918533,
-   "damping_up": 0.05166428761901774,
-   "down_range": 0.06590932995833731,
+   "damping_down": 0.5282084864090925,
+   "damping_up": 0.03433274673705822,
+   "down_range": 0.0658204845308954,
    "folds": 5,
    "folds_positive": 1,
-   "improvement": -0.676094362396535,
-   "improvement_high": -0.38111333228846916,
-   "improvement_low": -0.9821612613981053,
-   "n": 1797,
-   "periods": 1780,
+   "improvement": -0.686525468116411,
+   "improvement_high": -0.38744053238657533,
+   "improvement_low": -0.9880742049659365,
+   "n": 1844,
+   "periods": 1830,
    "previous_down": null,
    "previous_up": null,
    "promoted": false,
    "reasons": [
-    "significantly worse out of sample (interval -0.982 to -0.381)",
+    "significantly worse out of sample (interval -0.988 to -0.387)",
     "helped in only 1 of 5 held-out blocks, needs 4"
    ],
-   "up_range": 0.14701965637313322
+   "up_range": 0.14477456077329076
   },
   {
    "band": "(12, 24]",
-   "damping_down": 1.9143106388040763,
-   "damping_up": -0.682175713198747,
-   "down_range": 1.674130967099437,
+   "damping_down": 1.982029589259983,
+   "damping_up": -0.8037624577123526,
+   "down_range": 1.6953441494657477,
    "folds": 5,
-   "folds_positive": 4,
-   "improvement": 2.1579469219595353,
-   "improvement_high": 2.389456052828936,
-   "improvement_low": 1.9410447991123467,
-   "n": 6589,
-   "periods": 3378,
+   "folds_positive": 5,
+   "improvement": 2.532232280473117,
+   "improvement_high": 2.7809907198024555,
+   "improvement_low": 2.294606550599449,
+   "n": 6820,
+   "periods": 3599,
    "previous_down": null,
    "previous_up": null,
    "promoted": false,
    "reasons": [
-    "coefficient unstable across held-out blocks (up ranged 1.13, down ranged 1.67, limit 0.25)"
+    "coefficient unstable across held-out blocks (up ranged 1.15, down ranged 1.70, limit 0.25)"
    ],
-   "up_range": 1.1250410751007696
+   "up_range": 1.147133574345121
   },
   {
    "band": "(24, 48]",
-   "damping_down": 1.674394542893925,
-   "damping_up": -0.753730924202221,
-   "down_range": 1.5263950829044701,
+   "damping_down": 1.7706857530049258,
+   "damping_up": -0.8428234525940839,
+   "down_range": 1.4662458413120478,
    "folds": 5,
    "folds_positive": 4,
-   "improvement": 1.1664457646176807,
-   "improvement_high": 1.3813122953288333,
-   "improvement_low": 0.9467167793127832,
-   "n": 9829,
-   "periods": 3373,
+   "improvement": 1.624234646982682,
+   "improvement_high": 1.8571500026134906,
+   "improvement_low": 1.3769466440542344,
+   "n": 9960,
+   "periods": 3540,
    "previous_down": null,
    "previous_up": null,
    "promoted": false,
    "reasons": [
-    "coefficient unstable across held-out blocks (up ranged 2.03, down ranged 1.53, limit 0.25)"
+    "coefficient unstable across held-out blocks (up ranged 2.08, down ranged 1.47, limit 0.25)"
    ],
-   "up_range": 2.0315221110283437
+   "up_range": 2.0840761244612125
   },
   {
    "band": "(3, 6]",
-   "damping_down": 0.693810514114278,
-   "damping_up": 0.030154598557215702,
-   "down_range": 0.07928532177537151,
+   "damping_down": 0.6938422410942279,
+   "damping_up": 0.01247795059353765,
+   "down_range": 0.0742243154913741,
    "folds": 5,
    "folds_positive": 3,
-   "improvement": -0.02902557525726479,
-   "improvement_high": 0.2833158172115861,
-   "improvement_low": -0.32717430338802306,
-   "n": 1787,
-   "periods": 1771,
+   "improvement": -0.07755695464506829,
+   "improvement_high": 0.21927529021996117,
+   "improvement_low": -0.38109978382556486,
+   "n": 1838,
+   "periods": 1825,
    "previous_down": null,
    "previous_up": null,
    "promoted": false,
    "reasons": [
-    "interval includes zero (low -0.327)",
+    "interval includes zero (low -0.381)",
     "helped in only 3 of 5 held-out blocks, needs 4"
    ],
-   "up_range": 0.18644024113429536
+   "up_range": 0.19068878031623582
   },
   {
    "band": "(6, 12]",
-   "damping_down": 0.881361088994012,
-   "damping_up": -0.09112429739745061,
-   "down_range": 0.09790547118399673,
+   "damping_down": 0.8895391699289111,
+   "damping_up": -0.11764820858547613,
+   "down_range": 0.09805457140639728,
    "folds": 5,
    "folds_positive": 5,
-   "improvement": 1.127782240135062,
-   "improvement_high": 1.3417450710761556,
-   "improvement_low": 0.9007236504649719,
-   "n": 3435,
-   "periods": 2903,
-   "previous_down": 0.867541061421328,
-   "previous_up": -0.05753925485236918,
+   "improvement": 1.1401216136732906,
+   "improvement_high": 1.3604212504817348,
+   "improvement_low": 0.9235727658851658,
+   "n": 3551,
+   "periods": 3041,
+   "previous_down": 0.881361088994012,
+   "previous_up": -0.09112429739745061,
    "promoted": true,
    "reasons": [],
-   "up_range": 0.210292714281608
+   "up_range": 0.2223451778818124
   }
  ]
 }
