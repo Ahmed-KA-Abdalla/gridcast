@@ -1,0 +1,52 @@
+{
+ "captured_at": "2026-12-10T06:38:06.213846+00:00",
+ "endpoint": "/generation",
+ "envelope_version": 2,
+ "kind": "generation",
+ "licence": "CC BY 4.0",
+ "payload": {
+  "data": {
+   "from": "2026-12-10T06:00Z",
+   "generationmix": [
+    {
+     "fuel": "biomass",
+     "perc": 9.2
+    },
+    {
+     "fuel": "coal",
+     "perc": 0
+    },
+    {
+     "fuel": "imports",
+     "perc": 0.6
+    },
+    {
+     "fuel": "gas",
+     "perc": 10.6
+    },
+    {
+     "fuel": "nuclear",
+     "perc": 12.9
+    },
+    {
+     "fuel": "other",
+     "perc": 0
+    },
+    {
+     "fuel": "hydro",
+     "perc": 0
+    },
+    {
+     "fuel": "solar",
+     "perc": 0
+    },
+    {
+     "fuel": "wind",
+     "perc": 66.7
+    }
+   ],
+   "to": "2026-12-10T06:30Z"
+  }
+ },
+ "source": "NESO Carbon Intensity API"
+}
