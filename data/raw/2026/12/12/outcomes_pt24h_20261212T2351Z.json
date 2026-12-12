@@ -1,0 +1,444 @@
+{
+ "captured_at": "2026-12-12T23:51:05.961834+00:00",
+ "endpoint": "/intensity/2026-12-12T23:51Z/pt24h",
+ "envelope_version": 2,
+ "kind": "outcomes_pt24h",
+ "licence": "CC BY 4.0",
+ "payload": {
+  "data": [
+   {
+    "from": "2026-12-11T23:30Z",
+    "intensity": {
+     "actual": 212,
+     "forecast": 227,
+     "index": "high"
+    },
+    "to": "2026-12-12T00:00Z"
+   },
+   {
+    "from": "2026-12-12T00:00Z",
+    "intensity": {
+     "actual": 211,
+     "forecast": 224,
+     "index": "high"
+    },
+    "to": "2026-12-12T00:30Z"
+   },
+   {
+    "from": "2026-12-12T00:30Z",
+    "intensity": {
+     "actual": 209,
+     "forecast": 225,
+     "index": "high"
+    },
+    "to": "2026-12-12T01:00Z"
+   },
+   {
+    "from": "2026-12-12T01:00Z",
+    "intensity": {
+     "actual": 208,
+     "forecast": 218,
+     "index": "high"
+    },
+    "to": "2026-12-12T01:30Z"
+   },
+   {
+    "from": "2026-12-12T01:30Z",
+    "intensity": {
+     "actual": 208,
+     "forecast": 217,
+     "index": "high"
+    },
+    "to": "2026-12-12T02:00Z"
+   },
+   {
+    "from": "2026-12-12T02:00Z",
+    "intensity": {
+     "actual": 207,
+     "forecast": 220,
+     "index": "high"
+    },
+    "to": "2026-12-12T02:30Z"
+   },
+   {
+    "from": "2026-12-12T02:30Z",
+    "intensity": {
+     "actual": 208,
+     "forecast": 217,
+     "index": "high"
+    },
+    "to": "2026-12-12T03:00Z"
+   },
+   {
+    "from": "2026-12-12T03:00Z",
+    "intensity": {
+     "actual": 209,
+     "forecast": 218,
+     "index": "high"
+    },
+    "to": "2026-12-12T03:30Z"
+   },
+   {
+    "from": "2026-12-12T03:30Z",
+    "intensity": {
+     "actual": 213,
+     "forecast": 216,
+     "index": "high"
+    },
+    "to": "2026-12-12T04:00Z"
+   },
+   {
+    "from": "2026-12-12T04:00Z",
+    "intensity": {
+     "actual": 212,
+     "forecast": 216,
+     "index": "high"
+    },
+    "to": "2026-12-12T04:30Z"
+   },
+   {
+    "from": "2026-12-12T04:30Z",
+    "intensity": {
+     "actual": 215,
+     "forecast": 221,
+     "index": "high"
+    },
+    "to": "2026-12-12T05:00Z"
+   },
+   {
+    "from": "2026-12-12T05:00Z",
+    "intensity": {
+     "actual": 211,
+     "forecast": 219,
+     "index": "high"
+    },
+    "to": "2026-12-12T05:30Z"
+   },
+   {
+    "from": "2026-12-12T05:30Z",
+    "intensity": {
+     "actual": 215,
+     "forecast": 222,
+     "index": "high"
+    },
+    "to": "2026-12-12T06:00Z"
+   },
+   {
+    "from": "2026-12-12T06:00Z",
+    "intensity": {
+     "actual": 212,
+     "forecast": 213,
+     "index": "high"
+    },
+    "to": "2026-12-12T06:30Z"
+   },
+   {
+    "from": "2026-12-12T06:30Z",
+    "intensity": {
+     "actual": 202,
+     "forecast": 212,
+     "index": "high"
+    },
+    "to": "2026-12-12T07:00Z"
+   },
+   {
+    "from": "2026-12-12T07:00Z",
+    "intensity": {
+     "actual": 204,
+     "forecast": 211,
+     "index": "high"
+    },
+    "to": "2026-12-12T07:30Z"
+   },
+   {
+    "from": "2026-12-12T07:30Z",
+    "intensity": {
+     "actual": 209,
+     "forecast": 210,
+     "index": "high"
+    },
+    "to": "2026-12-12T08:00Z"
+   },
+   {
+    "from": "2026-12-12T08:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 209,
+     "index": "high"
+    },
+    "to": "2026-12-12T08:30Z"
+   },
+   {
+    "from": "2026-12-12T08:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 208,
+     "index": "high"
+    },
+    "to": "2026-12-12T09:00Z"
+   },
+   {
+    "from": "2026-12-12T09:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 207,
+     "index": "high"
+    },
+    "to": "2026-12-12T09:30Z"
+   },
+   {
+    "from": "2026-12-12T09:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 206,
+     "index": "high"
+    },
+    "to": "2026-12-12T10:00Z"
+   },
+   {
+    "from": "2026-12-12T10:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 202,
+     "index": "high"
+    },
+    "to": "2026-12-12T10:30Z"
+   },
+   {
+    "from": "2026-12-12T10:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 198,
+     "index": "high"
+    },
+    "to": "2026-12-12T11:00Z"
+   },
+   {
+    "from": "2026-12-12T11:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 194,
+     "index": "high"
+    },
+    "to": "2026-12-12T11:30Z"
+   },
+   {
+    "from": "2026-12-12T11:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 191,
+     "index": "high"
+    },
+    "to": "2026-12-12T12:00Z"
+   },
+   {
+    "from": "2026-12-12T12:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 185,
+     "index": "high"
+    },
+    "to": "2026-12-12T12:30Z"
+   },
+   {
+    "from": "2026-12-12T12:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 180,
+     "index": "high"
+    },
+    "to": "2026-12-12T13:00Z"
+   },
+   {
+    "from": "2026-12-12T13:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 176,
+     "index": "high"
+    },
+    "to": "2026-12-12T13:30Z"
+   },
+   {
+    "from": "2026-12-12T13:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 172,
+     "index": "high"
+    },
+    "to": "2026-12-12T14:00Z"
+   },
+   {
+    "from": "2026-12-12T14:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 169,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T14:30Z"
+   },
+   {
+    "from": "2026-12-12T14:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 168,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T15:00Z"
+   },
+   {
+    "from": "2026-12-12T15:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 165,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T15:30Z"
+   },
+   {
+    "from": "2026-12-12T15:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 162,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T16:00Z"
+   },
+   {
+    "from": "2026-12-12T16:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 159,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T16:30Z"
+   },
+   {
+    "from": "2026-12-12T16:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 157,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T17:00Z"
+   },
+   {
+    "from": "2026-12-12T17:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 155,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T17:30Z"
+   },
+   {
+    "from": "2026-12-12T17:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 152,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T18:00Z"
+   },
+   {
+    "from": "2026-12-12T18:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 132,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T18:30Z"
+   },
+   {
+    "from": "2026-12-12T18:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 125,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T19:00Z"
+   },
+   {
+    "from": "2026-12-12T19:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 114,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T19:30Z"
+   },
+   {
+    "from": "2026-12-12T19:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 110,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T20:00Z"
+   },
+   {
+    "from": "2026-12-12T20:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 104,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T20:30Z"
+   },
+   {
+    "from": "2026-12-12T20:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 99,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T21:00Z"
+   },
+   {
+    "from": "2026-12-12T21:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 96,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T21:30Z"
+   },
+   {
+    "from": "2026-12-12T21:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 95,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T22:00Z"
+   },
+   {
+    "from": "2026-12-12T22:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 93,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T22:30Z"
+   },
+   {
+    "from": "2026-12-12T22:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 90,
+     "index": "moderate"
+    },
+    "to": "2026-12-12T23:00Z"
+   },
+   {
+    "from": "2026-12-12T23:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 84,
+     "index": "low"
+    },
+    "to": "2026-12-12T23:30Z"
+   }
+  ]
+ },
+ "source": "NESO Carbon Intensity API"
+}
