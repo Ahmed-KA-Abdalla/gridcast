@@ -1,0 +1,111 @@
+{
+ "captured_at": "2026-12-14T04:14:06.684514+00:00",
+ "endpoint": "/intensity/2026-12-14T04:14Z/fw48h",
+ "envelope_version": 2,
+ "kind": "forecast_fw48h",
+ "licence": "CC BY 4.0",
+ "payload": {
+  "data": [
+   {
+    "from": "2026-12-14T04:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 95,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T04:30Z"
+   },
+   {
+    "from": "2026-12-14T04:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 95,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T05:00Z"
+   },
+   {
+    "from": "2026-12-14T05:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 93,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T05:30Z"
+   },
+   {
+    "from": "2026-12-14T05:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 93,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T06:00Z"
+   },
+   {
+    "from": "2026-12-14T06:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 95,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T06:30Z"
+   },
+   {
+    "from": "2026-12-14T06:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 98,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T07:00Z"
+   },
+   {
+    "from": "2026-12-14T07:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 115,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T07:30Z"
+   },
+   {
+    "from": "2026-12-14T07:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 126,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T08:00Z"
+   },
+   {
+    "from": "2026-12-14T08:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 131,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T08:30Z"
+   },
+   {
+    "from": "2026-12-14T08:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 131,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T09:00Z"
+   },
+   {
+    "from": "2026-12-14T09:00Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 134,
+     "index": "moderate"
+    },
+    "to": "2026-12-14T09:30Z"
+   }
+  ]
+ },
+ "source": "NESO Carbon Intensity API"
+}
