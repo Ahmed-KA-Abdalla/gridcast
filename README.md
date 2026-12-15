@@ -8,39 +8,39 @@
 
 <!-- figures:start -->
 
-_Figures below regenerated 2026-12-07 from 51,403 settled half-hours and 634 captured forecast issues._
+_Figures below regenerated 2026-12-15 from 51,678 settled half-hours and 646 captured forecast issues._
 
 **Decision quality** — 2h contiguous load within 24h. Rows ending `_matched` face the same
 decisions as the published forecast; `_full` rows are a different sample.
 
 | forecaster             |    n |   mean_regret |   hit_rate |   captured_fraction |
 |:-----------------------|-----:|--------------:|-----------:|--------------------:|
-| published              |  618 |         9.455 |      0.183 |               0.873 |
-| seasonal_naive_matched |  618 |        20.313 |      0.094 |               0.769 |
-| seasonal_mean_matched  |  618 |        19.044 |      0.079 |               0.79  |
-| seasonal_naive_full    | 1061 |        17.673 |      0.074 |               0.802 |
-| seasonal_mean_full     | 1061 |        13.11  |      0.084 |               0.849 |
+| published              |  627 |         9.469 |      0.187 |               0.872 |
+| seasonal_naive_matched |  627 |        20.783 |      0.093 |               0.764 |
+| seasonal_mean_matched  |  627 |        19.26  |      0.08  |               0.787 |
+| seasonal_naive_full    | 1066 |        17.789 |      0.074 |               0.8   |
+| seasonal_mean_full     | 1066 |        13.135 |      0.084 |               0.848 |
 
-**The promoted correction, out of sample** (asymmetric damping of (6, 12]): mean regret 11.107
-published against 10.319 corrected over 313 held-out decisions, a gain of +0.788 (+0.125 to +1.593), helped in 3 of 5 blocks.
+**The promoted correction, out of sample** (asymmetric damping of (6, 12]): mean regret 11.088
+published against 10.340 corrected over 322 held-out decisions, a gain of +0.748 (+0.120 to +1.513), helped in 3 of 5 blocks.
 
 **Damping correction**, as the gate last judged it: separate coefficients for upward and downward revisions, scored on 5 consecutive
 held-out blocks, each fitted on every earlier date.
 
-| band     | verdict   |     up |   down |   improvement |   interval low |   interval high | blocks helped   |    n |
-|:---------|:----------|-------:|-------:|--------------:|---------------:|----------------:|:----------------|-----:|
-| (0, 3]   | held back |  0.034 |  0.528 |        -0.687 |         -0.988 |          -0.387 | 1 of 5          | 1844 |
-| (12, 24] | held back | -0.804 |  1.982 |         2.532 |          2.295 |           2.781 | 5 of 5          | 6820 |
-| (24, 48] | held back | -0.843 |  1.771 |         1.624 |          1.377 |           1.857 | 4 of 5          | 9960 |
-| (3, 6]   | held back |  0.012 |  0.694 |        -0.078 |         -0.381 |           0.219 | 3 of 5          | 1838 |
-| (6, 12]  | promoted  | -0.118 |  0.89  |         1.14  |          0.924 |           1.36  | 5 of 5          | 3551 |
+| band     | verdict   |     up |   down |   improvement |   interval low |   interval high | blocks helped   |     n |
+|:---------|:----------|-------:|-------:|--------------:|---------------:|----------------:|:----------------|------:|
+| (0, 3]   | held back |  0.033 |  0.522 |        -0.689 |         -0.983 |          -0.386 | 1 of 5          |  1891 |
+| (12, 24] | held back | -0.773 |  1.968 |         2.493 |          2.263 |           2.723 | 5 of 5          |  7028 |
+| (24, 48] | held back | -0.856 |  1.672 |         1.558 |          1.329 |           1.798 | 4 of 5          | 10207 |
+| (3, 6]   | held back |  0.01  |  0.686 |        -0.133 |         -0.411 |           0.15  | 3 of 5          |  1883 |
+| (6, 12]  | promoted  | -0.105 |  0.888 |         1.115 |          0.896 |           1.329 | 5 of 5          |  3647 |
 
 **Seasonal drift** of intensity against summer, which is when the captured
 forecasts begin.
 
 | season   |   psi_against_summer | reading        |    mean |     n |
 |:---------|---------------------:|:---------------|--------:|------:|
-| winter   |                0.316 | large shift    | 144.938 | 11834 |
+| winter   |                0.322 | large shift    | 145.266 | 12109 |
 | spring   |                0.037 | stable         | 118.303 | 13248 |
 | summer   |                0     | stable         | 114.307 | 13217 |
 | autumn   |                0.158 | moderate shift | 133.674 | 13104 |
