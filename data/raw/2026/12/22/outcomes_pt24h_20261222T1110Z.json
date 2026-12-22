@@ -1,0 +1,120 @@
+{
+ "captured_at": "2026-12-22T11:10:24.174557+00:00",
+ "endpoint": "/intensity/2026-12-22T11:10Z/pt24h",
+ "envelope_version": 2,
+ "kind": "outcomes_pt24h",
+ "licence": "CC BY 4.0",
+ "payload": {
+  "data": [
+   {
+    "from": "2026-12-22T05:00Z",
+    "intensity": {
+     "actual": 83,
+     "forecast": 62,
+     "index": "low"
+    },
+    "to": "2026-12-22T05:30Z"
+   },
+   {
+    "from": "2026-12-22T05:30Z",
+    "intensity": {
+     "actual": 100,
+     "forecast": 66,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T06:00Z"
+   },
+   {
+    "from": "2026-12-22T06:00Z",
+    "intensity": {
+     "actual": 123,
+     "forecast": 90,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T06:30Z"
+   },
+   {
+    "from": "2026-12-22T06:30Z",
+    "intensity": {
+     "actual": 148,
+     "forecast": 87,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T07:00Z"
+   },
+   {
+    "from": "2026-12-22T07:00Z",
+    "intensity": {
+     "actual": 160,
+     "forecast": 93,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T07:30Z"
+   },
+   {
+    "from": "2026-12-22T07:30Z",
+    "intensity": {
+     "actual": 160,
+     "forecast": 94,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T08:00Z"
+   },
+   {
+    "from": "2026-12-22T08:00Z",
+    "intensity": {
+     "actual": 163,
+     "forecast": 96,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T08:30Z"
+   },
+   {
+    "from": "2026-12-22T08:30Z",
+    "intensity": {
+     "actual": 164,
+     "forecast": 97,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T09:00Z"
+   },
+   {
+    "from": "2026-12-22T09:00Z",
+    "intensity": {
+     "actual": 166,
+     "forecast": 168,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T09:30Z"
+   },
+   {
+    "from": "2026-12-22T09:30Z",
+    "intensity": {
+     "actual": 163,
+     "forecast": 170,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T10:00Z"
+   },
+   {
+    "from": "2026-12-22T10:00Z",
+    "intensity": {
+     "actual": 158,
+     "forecast": 168,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T10:30Z"
+   },
+   {
+    "from": "2026-12-22T10:30Z",
+    "intensity": {
+     "actual": null,
+     "forecast": 167,
+     "index": "moderate"
+    },
+    "to": "2026-12-22T11:00Z"
+   }
+  ]
+ },
+ "source": "NESO Carbon Intensity API"
+}
