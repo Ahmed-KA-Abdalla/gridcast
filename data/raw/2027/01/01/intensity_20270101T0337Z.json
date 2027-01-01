@@ -1,0 +1,21 @@
+{
+ "captured_at": "2027-01-01T03:37:09.634775+00:00",
+ "endpoint": "/intensity",
+ "envelope_version": 2,
+ "kind": "intensity",
+ "licence": "CC BY 4.0",
+ "payload": {
+  "data": [
+   {
+    "from": "2027-01-01T03:00Z",
+    "intensity": {
+     "actual": 65,
+     "forecast": 74,
+     "index": "low"
+    },
+    "to": "2027-01-01T03:30Z"
+   }
+  ]
+ },
+ "source": "NESO Carbon Intensity API"
+}
