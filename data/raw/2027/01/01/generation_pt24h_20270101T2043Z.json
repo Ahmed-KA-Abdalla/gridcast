@@ -1,0 +1,264 @@
+{
+ "captured_at": "2027-01-01T20:43:38.032760+00:00",
+ "endpoint": "/generation/2026-12-31T20:43Z/2027-01-01T20:43Z",
+ "envelope_version": 2,
+ "kind": "generation_pt24h",
+ "licence": "CC BY 4.0",
+ "payload": {
+  "data": [
+   {
+    "from": "2026-12-31T20:30Z",
+    "generationmix": [
+     {
+      "fuel": "biomass",
+      "perc": 2.2
+     },
+     {
+      "fuel": "coal",
+      "perc": 0
+     },
+     {
+      "fuel": "imports",
+      "perc": 18.1
+     },
+     {
+      "fuel": "gas",
+      "perc": 5.8
+     },
+     {
+      "fuel": "nuclear",
+      "perc": 14
+     },
+     {
+      "fuel": "other",
+      "perc": 0.9
+     },
+     {
+      "fuel": "hydro",
+      "perc": 2.2
+     },
+     {
+      "fuel": "solar",
+      "perc": 0
+     },
+     {
+      "fuel": "wind",
+      "perc": 56.7
+     }
+    ],
+    "to": "2026-12-31T21:00Z"
+   },
+   {
+    "from": "2026-12-31T21:00Z",
+    "generationmix": [
+     {
+      "fuel": "biomass",
+      "perc": 2.2
+     },
+     {
+      "fuel": "coal",
+      "perc": 0
+     },
+     {
+      "fuel": "imports",
+      "perc": 18.2
+     },
+     {
+      "fuel": "gas",
+      "perc": 6.5
+     },
+     {
+      "fuel": "nuclear",
+      "perc": 14.2
+     },
+     {
+      "fuel": "other",
+      "perc": 0.4
+     },
+     {
+      "fuel": "hydro",
+      "perc": 2.7
+     },
+     {
+      "fuel": "solar",
+      "perc": 0
+     },
+     {
+      "fuel": "wind",
+      "perc": 55.8
+     }
+    ],
+    "to": "2026-12-31T21:30Z"
+   },
+   {
+    "from": "2026-12-31T21:30Z",
+    "generationmix": [
+     {
+      "fuel": "biomass",
+      "perc": 2.3
+     },
+     {
+      "fuel": "coal",
+      "perc": 0
+     },
+     {
+      "fuel": "imports",
+      "perc": 17
+     },
+     {
+      "fuel": "gas",
+      "perc": 6.8
+     },
+     {
+      "fuel": "nuclear",
+      "perc": 14.3
+     },
+     {
+      "fuel": "other",
+      "perc": 0.8
+     },
+     {
+      "fuel": "hydro",
+      "perc": 2.8
+     },
+     {
+      "fuel": "solar",
+      "perc": 0
+     },
+     {
+      "fuel": "wind",
+      "perc": 56.1
+     }
+    ],
+    "to": "2026-12-31T22:00Z"
+   },
+   {
+    "from": "2026-12-31T22:00Z",
+    "generationmix": [
+     {
+      "fuel": "biomass",
+      "perc": 2.8
+     },
+     {
+      "fuel": "coal",
+      "perc": 0
+     },
+     {
+      "fuel": "imports",
+      "perc": 17.2
+     },
+     {
+      "fuel": "gas",
+      "perc": 6.1
+     },
+     {
+      "fuel": "nuclear",
+      "perc": 14.6
+     },
+     {
+      "fuel": "other",
+      "perc": 0.6
+     },
+     {
+      "fuel": "hydro",
+      "perc": 2.8
+     },
+     {
+      "fuel": "solar",
+      "perc": 0
+     },
+     {
+      "fuel": "wind",
+      "perc": 56
+     }
+    ],
+    "to": "2026-12-31T22:30Z"
+   },
+   {
+    "from": "2026-12-31T22:30Z",
+    "generationmix": [
+     {
+      "fuel": "biomass",
+      "perc": 3
+     },
+     {
+      "fuel": "coal",
+      "perc": 0
+     },
+     {
+      "fuel": "imports",
+      "perc": 16.2
+     },
+     {
+      "fuel": "gas",
+      "perc": 6.8
+     },
+     {
+      "fuel": "nuclear",
+      "perc": 14.7
+     },
+     {
+      "fuel": "other",
+      "perc": 1.6
+     },
+     {
+      "fuel": "hydro",
+      "perc": 2.5
+     },
+     {
+      "fuel": "solar",
+      "perc": 0
+     },
+     {
+      "fuel": "wind",
+      "perc": 55.2
+     }
+    ],
+    "to": "2026-12-31T23:00Z"
+   },
+   {
+    "from": "2026-12-31T23:00Z",
+    "generationmix": [
+     {
+      "fuel": "biomass",
+      "perc": 3.3
+     },
+     {
+      "fuel": "coal",
+      "perc": 0
+     },
+     {
+      "fuel": "imports",
+      "perc": 16.2
+     },
+     {
+      "fuel": "gas",
+      "perc": 6
+     },
+     {
+      "fuel": "nuclear",
+      "perc": 14.8
+     },
+     {
+      "fuel": "other",
+      "perc": 2.2
+     },
+     {
+      "fuel": "hydro",
+      "perc": 4
+     },
+     {
+      "fuel": "solar",
+      "perc": 0
+     },
+     {
+      "fuel": "wind",
+      "perc": 53.5
+     }
+    ],
+    "to": "2026-12-31T23:30Z"
+   }
+  ]
+ },
+ "source": "NESO Carbon Intensity API"
+}
